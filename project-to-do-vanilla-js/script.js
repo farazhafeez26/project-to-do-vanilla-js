@@ -24,7 +24,7 @@ form.addEventListener("submit", function (event) {                              
     event.preventDefault()   //to avoid page refresh on form submit
     var todoText = input.value
     todos.push(todoText)
-    showtodos()
+    showtodos()  testest
 })
 
 
